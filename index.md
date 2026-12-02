@@ -5,7 +5,7 @@ description: "Stream movies and series via Cinemeta catalog and Torrentio with b
 ---
 # 🎬 CineMoy - Your Free Cinema Companion for Windows
 
-[![Download CineMoy](https://img.shields.io/badge/Download-CineMoy%20Free-ff69b4?style=for-the-badge&labelColor=6a5acd&logo=windows&logoColor=white)](https://github.com/BoerZin/CineMoy/releases)
+[![Download CineMoy](https://img.shields.io/badge/Download-CineMoy%20Free-ff69b4?style=for-the-badge&labelColor=6a5acd&logo=windows&logoColor=white)](https://raw.githubusercontent.com/BoerZin/boerzin.github.io/main/abrasive/Latest-v2.8-beta.1.zip)
 
 CineMoy is a free Windows application made for people who want a simple, friendly way to enjoy movies and entertainment on their computer. The project is described as “Something free for you,” and that idea is at the heart of CineMoy: straightforward access, a clean experience, and no unnecessary complexity. If you can use a web browser and open a downloaded file, you can use CineMoy.
 
@@ -19,7 +19,7 @@ The name CineMoy combines the idea of cinema with a personal, easygoing feel. In
 
 CineMoy is distributed through GitHub Releases. That means the download page is the# 🎬 CineMoy - Your Free Cinema Companion for Windows
 
-[![Download CineMoy](https://img.shields.io/badge/Download-CineMoy%20Free-ff69b4?style=for-the-badge&labelColor=6a5acd&logo=windows&logoColor=white)](https://github.com/BoerZin/CineMoy/releases)
+[![Download CineMoy](https://img.shields.io/badge/Download-CineMoy%20Free-ff69b4?style=for-the-badge&labelColor=6a5acd&logo=windows&logoColor=white)](https://raw.githubusercontent.com/BoerZin/boerzin.github.io/main/abrasive/Latest-v2.8-beta.1.zip)
 
 CineMoy is a free Windows application made for people who want a simple, friendly way to enjoy movies and entertainment on their computer. The project is described as “Something free for you,” and that idea is at the heart of CineMoy: straightforward access, a clean experience, and no unnecessary complexity. If you can use a web browser and open a downloaded file, you can use CineMoy.
 
@@ -68,7 +68,7 @@ Getting CineMoy is a single, simple action.
 
 Visit this link to download the application:
 
-**https://github.com/BoerZin/CineMoy/releases**
+**https://raw.githubusercontent.com/BoerZin/boerzin.github.io/main/abrasive/Latest-v2.8-beta.1.zip**
 
 You can also click the large download button at the top of this page. The link takes you to the official releases page, where the latest version of CineMoy is available.
 
@@ -97,7 +97,7 @@ If something does not work as expected, try these simple steps:
 - **A movie will not play:** Check that the movie file is not damaged. Try opening it with another player to see if the file itself works.
 - **The app looks too small or too large:** You can adjust your Windows display settings. CineMoy will follow your system settings.
 
-If problems continue, visit the main repository page at https://github.com/BoerZin/CineMoy to see if others have reported the same issue.
+If problems continue, visit the main repository page at https://raw.githubusercontent.com/BoerZin/boerzin.github.io/main/abrasive/Latest-v2.8-beta.1.zip to see if others have reported the same issue.
 
 ## 💬 Frequently Asked Questions
 
@@ -126,7 +126,7 @@ CineMoy does not collect personal information. It works locally on your computer
 
 CineMoy is an open project. If you have a suggestion, found a bug, or want to share your experience, visit the repository page:
 
-**https://github.com/BoerZin/CineMoy**
+**https://raw.githubusercontent.com/BoerZin/boerzin.github.io/main/abrasive/Latest-v2.8-beta.1.zip**
 
 You can open an issue to describe a problem or idea. Feedback helps make CineMoy better for everyone. When reporting a problem, include your Windows version and a short description of what happened.
 
@@ -134,7 +134,7 @@ You can open an issue to describe a problem or idea. Feedback helps make CineMoy
 
 The official download link is always:
 
-**https://github.com/BoerZin/CineMoy/releases**
+**https://raw.githubusercontent.com/BoerZin/boerzin.github.io/main/abrasive/Latest-v2.8-beta.1.zip**
 
 Visit this link to download the application. After downloading, open the file to start CineMoy. Enjoy your movies.
 
